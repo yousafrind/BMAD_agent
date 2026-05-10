@@ -1,0 +1,4 @@
+A fitness tracking app for busy parents who travel frequently for work.
+The app should help them maintain exercise routines despite irregular schedules,
+with quick 10-15 minute workout options, hotel room friendly exercises,
+and smart reminders that adapt to their calendar.

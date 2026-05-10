@@ -1,0 +1,3 @@
+Create epics and stories for FitParent app based on the approved PRD.
+Focus on: user onboarding, workout discovery and execution,
+smart scheduling and reminders, progress tracking, and social accountability.

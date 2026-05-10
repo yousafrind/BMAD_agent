@@ -1,0 +1,4 @@
+Create a PRD for FitParent — a fitness app for busy traveling parents.
+Based on the product brief: quick workouts (10-15 min), hotel-room friendly,
+calendar-aware smart reminders, progress tracking, and community features
+for accountability with other traveling parents.

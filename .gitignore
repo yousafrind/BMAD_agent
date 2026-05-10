@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.local
+*_key.txt
+*-key.txt
+*.key
+
+# uv (lock IS committed; only the cache is not)
+.uv-cache/
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Engine runtime databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Engine runtime storage directories
+storage/
+test-storage/
+demo-storage/
+*-storage/
+
+# Generated handoff packages
+handoff-*.zip
+
+# BMAD per-project installation directories
+# (materialized inside storage/<project-id>/ at runtime; never committed)
+.claude/skills/
+_bmad/
+_bmad-output/
+
+# Root-level one-off debug / helper scripts created during development
+/check_*.py
+/clean_*.py
+/run_*.py
+/deepseek_key.txt
+
+# Temp notes at root
+/bmad_agent.md
+/updated_prj.md
+
+# Pip typo artifacts (e.g. "=1.0" from mistyped pip install)
+=*
+
+# Phantom directory created by literal {variable} substitution test
+/{project-root}/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
